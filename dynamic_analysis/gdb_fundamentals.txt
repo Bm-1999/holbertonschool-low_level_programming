@@ -1,0 +1,2 @@
+printf "0xF2EF340B\n0x449BC842\n0x65735AA6\n" > gdb_fundamentals.txt
+
