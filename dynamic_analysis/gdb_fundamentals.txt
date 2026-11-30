@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 0xF2EF340B
 0x449BC842
 0x65735AA6
+=======
+printf "0xF2EF340B\n0x449BC842\n0x65735AA6\n" > gdb_fundamentals.txt
+
+>>>>>>> de7050295e3e9a489cb95e974a1d89aef38e80b1
